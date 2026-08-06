@@ -8,7 +8,12 @@ pipeline {
             }
         }
 
-        stage('Run Application') {
+        stage('Run Tests') {
+            steps {
+                sh 'pytest'
+            }
+        }
+    stage('Run application') {
             steps {
                 sh 'python3 app.py'
             }
